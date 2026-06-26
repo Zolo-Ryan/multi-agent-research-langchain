@@ -1,0 +1,7 @@
+langchain
+langchain-ollama
+dotenv
+tavily-python
+beautifulsoup4
+rich
+streamlit
